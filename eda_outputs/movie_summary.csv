@@ -1,0 +1,1683 @@
+movieId,count,mean_rating,title
+1,452,3.8783185,Toy Story (1995)
+2,131,3.206107,GoldenEye (1995)
+3,90,3.0333333,Four Rooms (1995)
+4,209,3.5502393,Get Shorty (1995)
+5,86,3.3023255,Copycat (1995)
+6,26,3.5769231,Shanghai Triad (Yao a yao yao dao waipo qiao) (1995)
+7,392,3.7984693,Twelve Monkeys (1995)
+8,219,3.9954338,Babe (1995)
+9,299,3.896321,Dead Man Walking (1995)
+10,89,3.8314607,Richard III (1995)
+11,236,3.8474576,Seven (Se7en) (1995)
+12,267,4.385768,"Usual Suspects, The (1995)"
+13,184,3.4184783,Mighty Aphrodite (1995)
+14,183,3.9672132,"Postino, Il (1994)"
+15,293,3.778157,Mr. Holland's Opus (1995)
+16,39,3.2051282,French Twist (Gazon maudit) (1995)
+17,92,3.1195652,From Dusk Till Dawn (1996)
+18,10,2.8,"White Balloon, The (1995)"
+19,69,3.9565217,Antonia's Line (1995)
+20,72,3.4166667,Angels and Insects (1995)
+21,84,2.7619047,Muppet Treasure Island (1996)
+22,297,4.151515,Braveheart (1995)
+23,182,4.120879,Taxi Driver (1976)
+24,174,3.4482758,Rumble in the Bronx (1995)
+25,293,3.443686,"Birdcage, The (1996)"
+26,73,3.4520547,"Brothers McMullen, The (1995)"
+27,57,3.1052632,Bad Boys (1995)
+28,276,3.9311595,Apollo 13 (1995)
+29,114,2.6666667,Batman Forever (1995)
+30,37,3.945946,Belle de jour (1967)
+31,154,3.6298702,Crimson Tide (1995)
+32,81,3.7901235,Crumb (1994)
+33,97,3.4536083,Desperado (1995)
+34,7,2.7142856,"Doom Generation, The (1995)"
+35,11,2.1818182,Free Willy 2: The Adventure Home (1995)
+36,13,2.1538463,Mad Love (1995)
+37,8,2.25,Nadja (1994)
+38,120,3.0083334,"Net, The (1995)"
+39,87,3.2643678,Strange Days (1995)
+40,57,2.8947368,"To Wong Foo, Thanks for Everything! Julie Newmar (1995)"
+41,37,3.0810812,Billy Madison (1995)
+42,148,3.804054,Clerks (1994)
+43,40,3.0,Disclosure (1994)
+44,79,3.341772,Dolores Claiborne (1994)
+45,80,4.05,Eat Drink Man Woman (1994)
+46,27,3.5555556,Exotica (1994)
+47,133,3.6015038,Ed Wood (1994)
+48,117,4.094017,Hoop Dreams (1994)
+49,81,3.3209877,I.Q. (1994)
+50,583,4.3584905,Star Wars (1977)
+51,81,3.4567902,Legends of the Fall (1994)
+52,91,3.7692308,"Madness of King George, The (1994)"
+53,128,2.953125,Natural Born Killers (1994)
+54,104,3.2403846,Outbreak (1995)
+55,149,3.704698,"Professional, The (1994)"
+56,394,4.0609136,Pulp Fiction (1994)
+57,40,4.0,Priest (1994)
+58,175,3.6457143,Quiz Show (1994)
+59,83,4.0602407,Three Colors: Red (1994)
+60,64,4.015625,Three Colors: Blue (1993)
+61,59,3.8644068,Three Colors: White (1994)
+62,127,3.1417322,Stargate (1994)
+63,82,3.097561,"Santa Clause, The (1994)"
+64,283,4.4452295,"Shawshank Redemption, The (1994)"
+65,115,3.5391304,What's Eating Gilbert Grape (1993)
+66,162,3.5493827,While You Were Sleeping (1995)
+67,103,3.0485437,Ace Ventura: Pet Detective (1994)
+68,134,3.4179103,"Crow, The (1994)"
+69,321,3.8535826,Forrest Gump (1994)
+70,251,3.6613545,Four Weddings and a Funeral (1994)
+71,220,3.7818182,"Lion King, The (1994)"
+72,129,3.1937985,"Mask, The (1994)"
+73,128,3.46875,Maverick (1994)
+74,7,3.0,Faster Pussycat! Kill! Kill! (1965)
+75,5,3.0,Brother Minister: The Assassination of Malcolm X (1994)
+76,54,3.4074075,Carlito's Way (1993)
+77,151,3.2781458,"Firm, The (1993)"
+78,33,2.4545455,Free Willy (1993)
+79,336,4.044643,"Fugitive, The (1993)"
+80,68,2.764706,Hot Shots! Part Deux (1993)
+81,110,3.5545454,"Hudsucker Proxy, The (1994)"
+82,261,3.7203064,Jurassic Park (1993)
+83,176,4.0625,Much Ado About Nothing (1993)
+84,18,3.0,Robert A. Heinlein's The Puppet Masters (1994)
+85,58,3.0344827,"Ref, The (1994)"
+86,150,3.94,"Remains of the Day, The (1993)"
+87,138,3.905797,Searching for Bobby Fischer (1993)
+88,213,3.539906,Sleepless in Seattle (1993)
+89,275,4.1381817,Blade Runner (1982)
+90,95,3.0526316,So I Married an Axe Murderer (1993)
+91,143,3.5874126,"Nightmare Before Christmas, The (1993)"
+92,104,3.6153846,True Romance (1993)
+93,112,3.7232144,Welcome to the Dollhouse (1995)
+94,137,3.0875912,Home Alone (1990)
+95,219,3.8127854,Aladdin (1992)
+96,295,4.0067797,Terminator 2: Judgment Day (1991)
+97,256,3.7929688,Dances with Wolves (1990)
+98,390,4.2897434,"Silence of the Lambs, The (1991)"
+99,172,3.7093024,Snow White and the Seven Dwarfs (1937)
+100,508,4.155512,Fargo (1996)
+101,73,3.260274,Heavy Metal (1981)
+102,54,3.1296296,"Aristocats, The (1970)"
+103,15,1.8666667,All Dogs Go to Heaven 2 (1996)
+104,5,1.4,Theodore Rex (1995)
+105,74,2.5675676,Sgt. Bilko (1996)
+106,71,2.8873239,Diabolique (1996)
+107,42,3.5,Moll Flanders (1996)
+108,65,3.0769231,Kids in the Hall: Brain Candy (1996)
+109,130,3.4307692,Mystery Science Theater 3000: The Movie (1996)
+110,31,2.516129,Operation Dumbo Drop (1995)
+111,272,3.485294,"Truth About Cats & Dogs, The (1996)"
+112,20,2.45,Flipper (1996)
+113,9,4.111111,"Horseman on the Roof, The (Hussard sur le toit, Le) (1995)"
+114,67,4.447761,Wallace & Gromit: The Best of Aardman Animation (1996)
+115,15,3.7333333,"Haunted World of Edward D. Wood Jr., The (1995)"
+116,125,3.824,Cold Comfort Farm (1995)
+117,378,3.6931217,"Rock, The (1996)"
+118,293,3.215017,Twister (1996)
+119,4,4.5,Maya Lin: A Strong Clear Vision (1994)
+120,67,2.238806,Striptease (1996)
+121,429,3.4382284,Independence Day (ID4) (1996)
+122,106,2.3396227,"Cable Guy, The (1996)"
+123,115,3.2347827,"Frighteners, The (1996)"
+124,187,4.053476,Lone Star (1996)
+125,244,3.557377,Phenomenon (1996)
+126,97,3.8041236,"Spitfire Grill, The (1996)"
+127,413,4.283293,"Godfather, The (1972)"
+128,65,3.5384614,Supercop (1992)
+129,129,3.8217053,Bound (1996)
+130,23,2.2608695,Kansas City (1996)
+131,95,3.7263157,Breakfast at Tiffany's (1961)
+132,246,4.0772357,"Wizard of Oz, The (1939)"
+133,171,3.871345,Gone with the Wind (1939)
+134,198,4.292929,Citizen Kane (1941)
+135,259,3.969112,2001: A Space Odyssey (1968)
+136,105,4.1238093,Mr. Smith Goes to Washington (1939)
+137,171,3.9005847,Big Night (1996)
+138,19,2.5789473,D3: The Mighty Ducks (1996)
+139,50,2.78,"Love Bug, The (1969)"
+140,61,3.2131147,Homeward Bound: The Incredible Journey (1993)
+141,72,3.5,"20,000 Leagues Under the Sea (1954)"
+142,57,3.0701754,Bedknobs and Broomsticks (1971)
+143,222,3.7657657,"Sound of Music, The (1965)"
+144,243,3.872428,Die Hard (1988)
+145,65,2.4461539,"Lawnmower Man, The (1992)"
+146,10,2.5,Unhook the Stars (1996)
+147,185,3.4702702,"Long Kiss Goodnight, The (1996)"
+148,128,3.203125,"Ghost and the Darkness, The (1996)"
+149,23,3.0,Jude (1996)
+150,157,3.8280256,Swingers (1996)
+151,326,3.6319017,Willy Wonka and the Chocolate Factory (1971)
+152,82,3.6341465,Sleeper (1973)
+153,247,3.7854252,"Fish Called Wanda, A (1988)"
+154,174,3.7471263,Monty Python's Life of Brian (1979)
+155,98,3.1020408,Dirty Dancing (1987)
+156,148,3.9864864,Reservoir Dogs (1992)
+157,127,3.6929133,Platoon (1986)
+158,60,2.6166666,Weekend at Bernie's (1989)
+159,101,3.227723,Basic Instinct (1992)
+160,69,3.463768,Glengarry Glen Ross (1992)
+161,220,3.4818182,Top Gun (1986)
+162,106,3.5566037,On Golden Pond (1981)
+163,92,3.5543478,"Return of the Pink Panther, The (1974)"
+164,151,3.5894039,"Abyss, The (1989)"
+165,64,4.109375,Jean de Florette (1986)
+166,58,4.12069,Manon of the Spring (Manon des sources) (1986)
+167,67,2.9552238,Private Benjamin (1980)
+168,316,4.066456,Monty Python and the Holy Grail (1974)
+169,118,4.4661016,"Wrong Trousers, The (1993)"
+170,121,4.173554,Cinema Paradiso (1988)
+171,65,3.876923,Delicatessen (1991)
+172,367,4.2043595,"Empire Strikes Back, The (1980)"
+173,324,4.1728396,"Princess Bride, The (1987)"
+174,420,4.252381,Raiders of the Lost Ark (1981)
+175,208,3.8173077,Brazil (1985)
+176,284,3.9471831,Aliens (1986)
+177,137,3.8613138,"Good, The Bad and The Ugly, The (1966)"
+178,125,4.344,12 Angry Men (1957)
+179,221,3.9095023,"Clockwork Orange, A (1971)"
+180,221,4.045249,Apocalypse Now (1979)
+181,507,4.0078897,Return of the Jedi (1983)
+182,226,3.9513273,GoodFellas (1990)
+183,291,4.034364,Alien (1979)
+184,116,3.4310346,Army of Darkness (1993)
+185,239,4.1004186,Psycho (1960)
+186,251,3.8366535,"Blues Brothers, The (1980)"
+187,209,4.186603,"Godfather: Part II, The (1974)"
+188,170,3.682353,Full Metal Jacket (1987)
+189,66,4.1060605,"Grand Day Out, A (1992)"
+190,124,4.137097,Henry V (1989)
+191,276,4.1630435,Amadeus (1984)
+192,116,4.12069,Raging Bull (1980)
+193,157,3.9171975,"Right Stuff, The (1983)"
+194,241,4.058091,"Sting, The (1973)"
+195,301,3.933555,"Terminator, The (1984)"
+196,251,3.9163346,Dead Poets Society (1989)
+197,239,4.1046023,"Graduate, The (1967)"
+198,127,4.007874,Nikita (La Femme Nikita) (1990)
+199,165,4.1757574,"Bridge on the River Kwai, The (1957)"
+200,206,3.8252428,"Shining, The (1980)"
+201,89,3.516854,Evil Dead II (1987)
+202,280,3.7642858,Groundhog Day (1993)
+203,182,3.8681319,Unforgiven (1992)
+204,350,3.8342857,Back to the Future (1985)
+205,136,3.9926472,Patton (1970)
+206,50,3.38,Akira (1988)
+207,66,3.8181818,Cyrano de Bergerac (1990)
+208,200,3.945,Young Frankenstein (1974)
+209,191,3.905759,This Is Spinal Tap (1984)
+210,331,3.9305136,Indiana Jones and the Last Crusade (1989)
+211,206,3.9126213,M*A*S*H (1970)
+212,92,3.4565217,"Unbearable Lightness of Being, The (1988)"
+213,134,3.9850745,"Room with a View, A (1986)"
+214,114,3.3508773,Pink Floyd - The Wall (1982)
+215,212,3.6981132,Field of Dreams (1989)
+216,290,3.9103448,When Harry Met Sally... (1989)
+217,120,3.1583333,Bram Stoker's Dracula (1992)
+218,171,3.4561403,Cape Fear (1991)
+219,111,3.1711712,"Nightmare on Elm Street, A (1984)"
+220,66,3.3636363,"Mirror Has Two Faces, The (1996)"
+221,74,3.7297297,Breaking the Waves (1996)
+222,365,3.660274,Star Trek: First Contact (1996)
+223,136,4.1985292,Sling Blade (1996)
+224,44,3.7045455,Ridicule (1996)
+225,109,2.9082568,101 Dalmatians (1996)
+226,166,3.3554218,Die Hard 2 (1990)
+227,161,3.279503,Star Trek VI: The Undiscovered Country (1991)
+228,244,3.8155737,Star Trek: The Wrath of Khan (1982)
+229,171,3.1111112,Star Trek III: The Search for Spock (1984)
+230,199,3.4472363,Star Trek IV: The Voyage Home (1986)
+231,142,2.6830986,Batman Returns (1992)
+232,101,3.2079208,Young Guns (1988)
+233,124,3.2903225,Under Siege (1992)
+234,280,3.775,Jaws (1975)
+235,217,2.8479264,Mars Attacks! (1996)
+236,45,3.6222222,Citizen Ruth (1996)
+237,384,3.7109375,Jerry Maguire (1996)
+238,256,3.875,Raising Arizona (1987)
+239,150,3.5133333,Sneakers (1992)
+240,156,2.7884614,Beavis and Butt-head Do America (1996)
+241,128,3.546875,"Last of the Mohicans, The (1992)"
+242,117,3.991453,Kolya (1996)
+243,132,2.439394,Jungle2Jungle (1997)
+244,48,3.1666667,Smilla's Sense of Snow (1997)
+245,240,3.1083333,"Devil's Own, The (1997)"
+246,124,3.935484,Chasing Amy (1997)
+247,5,1.8,Turbo: A Power Rangers Movie (1997)
+248,160,3.675,Grosse Pointe Blank (1997)
+249,130,3.2461538,Austin Powers: International Man of Mystery (1997)
+250,197,3.4771574,"Fifth Element, The (1997)"
+251,46,4.2608695,Shall We Dance? (1996)
+252,158,2.943038,"Lost World: Jurassic Park, The (1997)"
+253,26,3.6923077,"Pillow Book, The (1995)"
+254,62,2.451613,Batman & Robin (1997)
+255,172,3.360465,My Best Friend's Wedding (1997)
+256,16,3.5625,When the Cats Away (Chacun cherche son chat) (1996)
+257,303,3.7458746,Men in Black (1997)
+258,509,3.8035364,Contact (1997)
+259,162,2.6851852,George of the Jungle (1997)
+260,127,2.574803,Event Horizon (1997)
+261,43,2.5581396,Air Bud (1997)
+262,66,3.7121212,In the Company of Men (1997)
+263,19,2.1578948,Steel (1997)
+264,101,2.7425742,Mimic (1997)
+265,227,3.8634362,"Hunt for Red October, The (1990)"
+266,35,2.7142856,Kull the Conqueror (1997)
+267,9,3.4444444,unknown
+268,255,3.792157,Chasing Amy (1997)
+269,315,3.926984,"Full Monty, The (1997)"
+270,136,3.5955882,Gattaca (1997)
+271,211,3.2322276,Starship Troopers (1997)
+272,198,4.262626,Good Will Hunting (1997)
+273,223,3.5695066,Heat (1995)
+274,190,3.5,Sabrina (1995)
+275,268,4.011194,Sense and Sensibility (1995)
+276,298,3.6979866,Leaving Las Vegas (1995)
+277,71,3.4647887,Restoration (1995)
+278,60,3.2333333,Bed of Roses (1996)
+279,28,3.2857144,Once Upon a Time... When We Were Colored (1995)
+280,85,3.1882353,Up Close and Personal (1996)
+281,146,3.1438355,"River Wild, The (1994)"
+282,232,3.685345,"Time to Kill, A (1996)"
+283,177,3.717514,Emma (1996)
+284,193,3.1606216,Tin Cup (1996)
+285,162,4.265432,Secrets & Lies (1996)
+286,481,3.6569645,"English Patient, The (1996)"
+287,78,3.5897436,Marvin's Room (1996)
+288,478,3.4414227,Scream (1996)
+289,259,2.980695,Evita (1996)
+290,96,3.1145833,Fierce Creatures (1997)
+291,127,3.3700788,Absolute Power (1997)
+292,114,3.6666667,Rosewood (1997)
+293,147,3.802721,Donnie Brasco (1997)
+294,485,3.156701,Liar Liar (1997)
+295,77,3.4025974,Breakdown (1997)
+296,6,3.3333333,"Promesse, La (1996)"
+297,50,3.96,Ulee's Gold (1997)
+298,194,3.7680411,Face/Off (1997)
+299,73,2.9315069,Hoodlum (1997)
+300,431,3.6310904,Air Force One (1997)
+301,230,3.3043478,In & Out (1997)
+302,297,4.1616163,L.A. Confidential (1997)
+303,134,3.686567,Ulee's Gold (1997)
+304,149,3.5369127,Fly Away Home (1996)
+305,87,3.6436782,"Ice Storm, The (1997)"
+306,96,3.9479167,"Mrs. Brown (Her Majesty, Mrs. Brown) (1997)"
+307,188,3.5159574,"Devil's Advocate, The (1997)"
+308,30,2.9666667,FairyTale: A True Story (1997)
+309,28,2.857143,Deceiver (1997)
+310,145,3.6,"Rainmaker, The (1997)"
+311,75,3.68,"Wings of the Dove, The (1997)"
+312,80,3.1625,Midnight in the Garden of Good and Evil (1997)
+313,350,4.245714,Titanic (1997)
+314,5,1.0,3 Ninjas: High Noon At Mega Mountain (1998)
+315,160,4.1,Apt Pupil (1998)
+316,112,4.196429,As Good As It Gets (1997)
+317,102,3.9117646,In the Name of the Father (1993)
+318,298,4.466443,Schindler's List (1993)
+319,168,3.2738094,Everyone Says I Love You (1996)
+320,20,4.05,Paradise Lost: The Child Murders at Robin Hood Hills (1996)
+321,169,3.1301775,Mother (1996)
+322,218,3.087156,Murder at 1600 (1997)
+323,240,2.9333334,Dante's Peak (1997)
+324,125,3.136,Lost Highway (1997)
+325,128,2.546875,Crash (1996)
+326,175,3.36,G.I. Jane (1997)
+327,175,3.377143,Cop Land (1997)
+328,295,3.4237287,Conspiracy Theory (1997)
+329,45,3.3333333,Desperate Measures (1998)
+330,41,3.0243902,187 (1997)
+331,113,3.539823,"Edge, The (1997)"
+332,143,3.4615386,Kiss the Girls (1997)
+333,251,3.5936255,"Game, The (1997)"
+334,64,3.359375,U Turn (1997)
+335,21,2.7619047,How to Be a Player (1997)
+336,43,2.627907,Playing God (1997)
+337,18,3.0,"House of Yes, The (1997)"
+338,91,2.6593406,Bean (1997)
+339,47,3.255319,Mad City (1997)
+340,189,3.5873015,Boogie Nights (1997)
+341,11,3.090909,Critical Care (1997)
+342,52,2.9230769,"Man Who Knew Too Little, The (1997)"
+343,124,3.096774,Alien: Resurrection (1997)
+344,55,3.6545455,"Apostle, The (1997)"
+345,65,3.4,Deconstructing Harry (1997)
+346,126,3.642857,Jackie Brown (1997)
+347,137,3.510949,Wag the Dog (1997)
+348,27,3.2962964,Desperate Measures (1998)
+349,31,2.903226,Hard Rain (1998)
+350,41,3.1463416,Fallen (1998)
+351,20,2.7,"Prophecy II, The (1998)"
+352,26,2.1153846,Spice World (1997)
+353,14,2.4285715,Deep Rising (1998)
+354,72,3.4861112,"Wedding Singer, The (1998)"
+355,41,2.9268293,Sphere (1998)
+356,97,3.3814433,"Client, The (1994)"
+357,264,4.2916665,One Flew Over the Cuckoo's Nest (1975)
+358,143,2.6153846,Spawn (1997)
+359,18,3.5,"Assignment, The (1997)"
+360,10,3.2,Wonderland (1997)
+361,10,3.5,Incognito (1997)
+362,28,2.8214285,Blues Brothers 2000 (1998)
+363,47,2.7234042,Sudden Death (1995)
+364,37,2.6756756,Ace Ventura: When Nature Calls (1995)
+365,48,3.2083333,Powder (1995)
+366,47,3.3404255,Dangerous Minds (1995)
+367,170,3.4588234,Clueless (1995)
+368,31,1.9032258,Bio-Dome (1996)
+369,55,2.6363637,Black Sheep (1996)
+370,39,2.8205128,Mary Reilly (1996)
+371,67,3.164179,"Bridges of Madison County, The (1995)"
+372,34,3.5294118,Jeffrey (1995)
+373,39,2.897436,Judge Dredd (1995)
+374,11,2.2727273,Mighty Morphin Power Rangers: The Movie (1995)
+375,23,1.9565217,Showgirls (1995)
+376,24,2.8333333,Houseguest (1994)
+377,13,2.1538463,Heavyweights (1994)
+378,101,3.7227724,Miracle on 34th Street (1994)
+379,43,2.9767442,Tales From the Crypt Presents: Demon Knight (1995)
+380,116,3.336207,Star Trek: Generations (1994)
+381,100,3.55,Muriel's Wedding (1994)
+382,111,3.5945945,"Adventures of Priscilla, Queen of the Desert, The (1994)"
+383,31,2.064516,"Flintstones, The (1994)"
+384,69,2.7826087,Naked Gun 33 1/3: The Final Insult (1994)
+385,208,3.5625,True Lies (1994)
+386,87,2.816092,Addams Family Values (1993)
+387,65,3.3846154,"Age of Innocence, The (1993)"
+388,28,2.392857,Beverly Hills Cop III (1994)
+389,27,3.4444444,Black Beauty (1994)
+390,10,3.2,Fear of a Black Hat (1993)
+391,59,2.7457628,Last Action Hero (1993)
+392,68,3.5441177,"Man Without a Face, The (1993)"
+393,192,3.4114583,Mrs. Doubtfire (1993)
+394,12,3.3333333,Radioland Murders (1994)
+395,56,2.5892856,Robin Hood: Men in Tights (1993)
+396,54,2.8148148,Serial Mom (1994)
+397,12,2.5833333,Striking Distance (1993)
+398,26,2.0769231,Super Mario Bros. (1993)
+399,89,3.3033707,"Three Musketeers, The (1993)"
+400,18,2.7222223,"Little Rascals, The (1994)"
+401,76,2.8026316,"Brady Bunch Movie, The (1995)"
+402,170,3.464706,Ghost (1990)
+403,201,3.4278607,Batman (1989)
+404,101,3.6732674,Pinocchio (1940)
+405,344,3.3139534,Mission: Impossible (1996)
+406,49,2.4489796,Thinner (1996)
+407,43,2.511628,Spy Hard (1996)
+408,112,4.491071,"Close Shave, A (1995)"
+409,70,3.142857,Jack (1996)
+410,162,3.1296296,Kingpin (1996)
+411,163,2.9141104,"Nutty Professor, The (1996)"
+412,93,2.3978496,"Very Brady Sequel, A (1996)"
+413,55,2.6363637,Tales from the Crypt Presents: Bordello of Blood (1996)
+414,62,3.532258,My Favorite Year (1982)
+415,25,2.84,"Apple Dumpling Gang, The (1975)"
+416,64,3.484375,Old Yeller (1957)
+417,73,3.0958905,"Parent Trap, The (1961)"
+418,129,3.5813954,Cinderella (1950)
+419,178,3.724719,Mary Poppins (1964)
+420,81,3.6666667,Alice in Wonderland (1951)
+421,106,3.5943396,William Shakespeare's Romeo and Juliet (1996)
+422,26,2.8461537,Aladdin and the King of Thieves (1996)
+423,300,3.8333333,E.T. the Extra-Terrestrial (1982)
+424,19,1.3157895,Children of the Corn: The Gathering (1996)
+425,85,3.7411764,Bob Roberts (1992)
+426,32,2.84375,"Transformers: The Movie, The (1986)"
+427,219,4.2922373,To Kill a Mockingbird (1962)
+428,121,3.8181818,Harold and Maude (1971)
+429,97,3.9381444,"Day the Earth Stood Still, The (1951)"
+430,93,4.0,Duck Soup (1933)
+431,153,3.5359478,Highlander (1986)
+432,174,3.770115,Fantasia (1940)
+433,171,3.6900585,Heathers (1989)
+434,67,3.835821,Forbidden Planet (1956)
+435,216,3.949074,Butch Cassidy and the Sundance Kid (1969)
+436,99,3.5353534,"American Werewolf in London, An (1981)"
+437,5,1.0,Amityville 1992: It's About Time (1992)
+438,6,1.1666666,Amityville 3-D (1983)
+439,5,1.0,Amityville: A New Generation (1993)
+440,14,1.6428572,Amityville II: The Possession (1982)
+441,53,2.5660377,"Amityville Horror, The (1979)"
+442,4,1.25,"Amityville Curse, The (1990)"
+443,162,3.808642,"Birds, The (1963)"
+444,46,2.7173913,"Blob, The (1958)"
+445,22,3.5,"Body Snatcher, The (1945)"
+446,9,2.4444444,Burnt Offerings (1976)
+447,121,3.5041323,Carrie (1976)
+448,85,3.3882353,"Omen, The (1976)"
+449,117,3.034188,Star Trek: The Motion Picture (1979)
+450,63,2.3968253,Star Trek V: The Final Frontier (1989)
+451,170,3.3470588,Grease (1978)
+452,66,2.6666667,Jaws 2 (1978)
+453,16,1.9375,Jaws 3-D (1983)
+454,16,2.875,Bastard Out of Carolina (1996)
+455,145,3.2551725,Jackie Chan's First Strike (1996)
+456,48,2.3125,Beverly Hills Ninja (1997)
+457,27,1.7407408,Free Willy 3: The Rescue (1997)
+458,90,3.1222222,Nixon (1995)
+459,24,3.75,"Cry, the Beloved Country (1995)"
+460,28,3.0,"Crossing Guard, The (1995)"
+461,74,3.6216216,Smoke (1995)
+462,148,3.804054,Like Water For Chocolate (Como agua para chocolate) (1992)
+463,71,3.859155,"Secret of Roan Inish, The (1994)"
+464,27,3.5925925,Vanya on 42nd Street (1994)
+465,85,3.5647058,"Jungle Book, The (1994)"
+466,52,3.5961537,Red Rock West (1992)
+467,48,3.7916667,"Bronx Tale, A (1993)"
+468,64,3.3125,Rudy (1993)
+469,67,3.7761195,Short Cuts (1993)
+470,108,3.6666667,Tombstone (1993)
+471,221,3.6108596,Courage Under Fire (1996)
+472,158,3.0822785,Dragonheart (1996)
+473,126,3.1269841,James and the Giant Peach (1996)
+474,194,4.2525773,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963)
+475,250,3.884,Trainspotting (1996)
+476,160,3.01875,"First Wives Club, The (1996)"
+477,95,3.2105262,Matilda (1996)
+478,104,4.1153846,"Philadelphia Story, The (1940)"
+479,179,4.2513967,Vertigo (1958)
+480,179,4.2849164,North by Northwest (1959)
+481,63,3.936508,"Apartment, The (1960)"
+482,128,3.984375,Some Like It Hot (1959)
+483,243,4.45679,Casablanca (1942)
+484,138,4.210145,"Maltese Falcon, The (1941)"
+485,125,3.816,My Fair Lady (1964)
+486,64,3.796875,Sabrina (1954)
+487,68,4.102941,Roman Holiday (1953)
+488,65,4.2,Sunset Blvd. (1950)
+489,52,4.1153846,Notorious (1946)
+490,50,4.02,To Catch a Thief (1955)
+491,67,3.7910447,"Adventures of Robin Hood, The (1938)"
+492,59,3.8644068,East of Eden (1955)
+493,60,4.15,"Thin Man, The (1934)"
+494,56,4.0,His Girl Friday (1940)
+495,59,3.661017,Around the World in 80 Days (1956)
+496,231,4.121212,It's a Wonderful Life (1946)
+497,68,3.8382354,Bringing Up Baby (1938)
+498,152,4.1842103,"African Queen, The (1951)"
+499,62,3.951613,Cat on a Hot Tin Roof (1958)
+500,31,3.903226,Fly Away Home (1996)
+501,123,3.495935,Dumbo (1941)
+502,57,3.7017543,Bananas (1971)
+503,39,3.6410255,"Candidate, The (1972)"
+504,122,3.819672,Bonnie and Clyde (1967)
+505,68,4.0,Dial M for Murder (1954)
+506,90,3.8555555,Rebel Without a Cause (1955)
+507,98,3.8163266,"Streetcar Named Desire, A (1951)"
+508,215,3.5953488,"People vs. Larry Flynt, The (1996)"
+509,121,3.8512397,My Left Foot (1989)
+510,121,3.9421487,"Magnificent Seven, The (1954)"
+511,173,4.231214,Lawrence of Arabia (1962)
+512,57,4.0,Wings of Desire (1987)
+513,72,4.3333335,"Third Man, The (1949)"
+514,180,3.911111,Annie Hall (1977)
+515,201,4.20398,"Boot, Das (1981)"
+516,63,3.9682539,Local Hero (1983)
+517,91,3.7692308,Manhattan (1979)
+518,89,3.6516855,Miller's Crossing (1990)
+519,80,4.1,"Treasure of the Sierra Madre, The (1948)"
+520,124,4.104839,"Great Escape, The (1963)"
+521,120,3.8333333,"Deer Hunter, The (1978)"
+522,35,3.7714286,Down by Law (1986)
+523,164,3.9939024,Cool Hand Luke (1967)
+524,46,4.021739,"Great Dictator, The (1940)"
+525,73,4.027397,"Big Sleep, The (1946)"
+526,124,3.830645,Ben-Hur (1959)
+527,195,4.020513,Gandhi (1982)
+528,121,4.132231,"Killing Fields, The (1984)"
+529,93,3.9784946,My Life as a Dog (Mitt liv som hund) (1985)
+530,80,4.025,"Man Who Would Be King, The (1975)"
+531,129,3.9224806,Shine (1996)
+532,22,3.3181818,Kama Sutra: A Tale of Love (1996)
+533,15,3.6666667,"Daytrippers, The (1996)"
+534,13,3.3076923,Traveller (1997)
+535,54,3.1666667,Addicted to Love (1997)
+536,10,3.3,Ponette (1996)
+537,30,3.6333334,My Own Private Idaho (1991)
+538,66,3.4242425,Anastasia (1997)
+539,44,2.4772727,Mouse Hunt (1997)
+540,43,2.511628,Money Train (1995)
+541,49,2.877551,Mortal Kombat (1995)
+542,51,2.5294118,Pocahontas (1995)
+543,21,3.6190476,"Misérables, Les (1995)"
+544,71,3.1549296,Things to Do in Denver when You're Dead (1995)
+545,12,1.8333334,Vampire in Brooklyn (1995)
+546,254,3.031496,Broken Arrow (1996)
+547,41,3.3414633,"Young Poisoner's Handbook, The (1995)"
+548,12,2.1666667,"NeverEnding Story III, The (1994)"
+549,92,3.5652175,Rob Roy (1995)
+550,151,3.284768,Die Hard: With a Vengeance (1995)
+551,24,2.4166667,Lord of Illusions (1995)
+552,45,2.8666666,Species (1995)
+553,63,3.2857144,"Walk in the Clouds, A (1995)"
+554,102,2.8039215,Waterworld (1995)
+555,10,2.0,White Man's Burden (1995)
+556,12,2.5,Wild Bill (1995)
+557,17,3.1176472,Farinelli: il castrato (1994)
+558,70,3.6714287,Heavenly Creatures (1994)
+559,137,3.1824818,Interview with the Vampire (1994)
+560,22,2.7272727,"Kid in King Arthur's Court, A (1995)"
+561,59,3.0677967,Mary Shelley's Frankenstein (1994)
+562,48,3.2083333,"Quick and the Dead, The (1995)"
+563,29,2.413793,Stephen King's The Langoliers (1995)
+564,27,2.0370371,Tales from the Hood (1995)
+565,22,2.6818182,Village of the Damned (1995)
+566,179,3.5698323,Clear and Present Danger (1994)
+567,35,2.8,Wes Craven's New Nightmare (1994)
+568,230,3.6478262,Speed (1994)
+569,67,2.7014925,Wolf (1994)
+570,50,3.1,Wyatt Earp (1994)
+571,28,2.5,Another Stakeout (1993)
+572,29,2.7586207,Blown Away (1994)
+573,33,2.939394,Body Snatchers (1993)
+574,15,2.2,Boxing Helena (1993)
+575,44,2.5454545,City Slickers II: The Legend of Curly's Gold (1994)
+576,93,3.0215054,Cliffhanger (1993)
+577,41,2.2195122,Coneheads (1993)
+578,92,3.152174,Demolition Man (1993)
+579,19,2.631579,Fatal Instinct (1993)
+580,32,3.375,"Englishman Who Went Up a Hill, But Came Down a Mountain, The (1995)"
+581,59,3.220339,Kalifornia (1993)
+582,168,3.6011906,"Piano, The (1993)"
+583,37,3.0,Romeo Is Bleeding (1993)
+584,79,3.544304,"Secret Garden, The (1993)"
+585,39,2.4871795,Son in Law (1993)
+586,34,2.6764705,Terminal Velocity (1994)
+587,14,3.5714285,"Hour of the Pig, The (1993)"
+588,202,3.7920792,Beauty and the Beast (1991)
+589,43,4.023256,"Wild Bunch, The (1969)"
+590,18,2.0,Hellraiser: Bloodline (1996)
+591,178,3.6011236,Primal Fear (1996)
+592,9,3.3333333,True Crime (1995)
+593,12,3.1666667,Stalingrad (1993)
+594,5,2.4,Heavy (1995)
+595,64,3.09375,"Fan, The (1996)"
+596,127,3.3779528,"Hunchback of Notre Dame, The (1996)"
+597,206,3.1504855,Eraser (1996)
+598,4,2.25,"Big Squeeze, The (1996)"
+599,1,1.0,Police Story 4: Project S (Chao ji ji hua) (1993)
+600,2,3.0,Daniel Defoe's Robinson Crusoe (1996)
+601,20,4.0,For Whom the Bell Tolls (1943)
+602,50,3.7,"American in Paris, An (1951)"
+603,209,4.38756,Rear Window (1954)
+604,81,4.012346,It Happened One Night (1934)
+605,31,3.3548386,Meet Me in St. Louis (1944)
+606,66,4.0454545,All About Eve (1950)
+607,66,3.969697,Rebecca (1940)
+608,30,3.9333334,Spellbound (1945)
+609,60,3.5833333,Father of the Bride (1950)
+610,41,3.6585367,Gigi (1958)
+611,40,4.1,Laura (1944)
+612,34,3.9411764,Lost Horizon (1937)
+613,27,4.037037,My Man Godfrey (1936)
+614,51,3.745098,Giant (1956)
+615,59,4.0508475,"39 Steps, The (1935)"
+616,64,3.421875,Night of the Living Dead (1968)
+617,18,3.7777777,"Blue Angel, The (Blaue Engel, Der) (1930)"
+618,18,3.6111112,Picnic (1955)
+619,64,3.171875,Extreme Measures (1996)
+620,43,3.0930233,"Chamber, The (1996)"
+621,11,2.909091,"Davy Crockett, King of the Wild Frontier (1955)"
+622,39,3.3589745,Swiss Family Robinson (1960)
+623,39,2.9230769,Angels in the Outfield (1994)
+624,22,3.2727273,"Three Caballeros, The (1945)"
+625,82,3.3292682,"Sword in the Stone, The (1963)"
+626,4,3.25,So Dear to My Heart (1949)
+627,75,3.2266667,Robin Hood: Prince of Thieves (1991)
+628,169,3.514793,Sleepers (1996)
+629,77,3.3376622,Victor/Victoria (1982)
+630,31,3.2903225,"Great Race, The (1965)"
+631,119,3.6218488,"Crying Game, The (1992)"
+632,58,3.8965516,Sophie's Choice (1982)
+633,69,4.057971,"Christmas Carol, A (1938)"
+634,24,3.75,Microcosmos: Le peuple de l'herbe (1996)
+635,23,2.7391305,"Fog, The (1980)"
+636,91,3.2417583,Escape from New York (1981)
+637,38,3.0263157,"Howling, The (1981)"
+638,44,3.7727273,"Return of Martin Guerre, The (Retour de Martin Guerre, Le) (1982)"
+639,40,3.7,"Tin Drum, The (Blechtrommel, Die) (1979)"
+640,82,3.0243902,"Cook the Thief His Wife & Her Lover, The (1989)"
+641,33,4.212121,Paths of Glory (1957)
+642,89,3.483146,"Grifters, The (1990)"
+643,4,3.0,The Innocent (1994)
+644,35,3.7714286,"Thin Blue Line, The (1988)"
+645,27,3.8148148,Paris Is Burning (1990)
+646,38,3.868421,Once Upon a Time in the West (1969)
+647,70,4.1,Ran (1985)
+648,67,4.029851,"Quiet Man, The (1952)"
+649,50,3.4,Once Upon a Time in America (1984)
+650,72,3.5416667,"Seventh Seal, The (Sjunde inseglet, Det) (1957)"
+651,171,4.0760236,Glory (1989)
+652,90,3.8888888,Rosencrantz and Guildenstern Are Dead (1990)
+653,34,3.9117646,Touch of Evil (1958)
+654,147,4.1360545,Chinatown (1974)
+655,227,3.8810573,Stand by Me (1986)
+656,44,4.0,M (1931)
+657,131,4.259542,"Manchurian Candidate, The (1962)"
+658,79,3.4177215,Pump Up the Volume (1990)
+659,115,4.078261,Arsenic and Old Lace (1944)
+660,153,3.764706,Fried Green Tomatoes (1991)
+661,88,4.1022725,High Noon (1952)
+662,82,3.4268293,Somewhere in Time (1980)
+663,116,3.9051723,Being There (1979)
+664,46,3.5434783,"Paris, Texas (1984)"
+665,100,2.83,Alien 3 (1992)
+666,5,2.4,Blood For Dracula (Andy Warhol's Dracula) (1974)
+667,12,2.1666667,Audrey Rose (1977)
+668,6,2.1666667,Blood Beach (1981)
+669,13,1.6153846,Body Parts (1991)
+670,36,3.0,Body Snatchers (1993)
+671,46,3.6086957,Bride of Frankenstein (1935)
+672,65,2.7230768,Candyman (1992)
+673,86,3.5232558,Cape Fear (1962)
+674,48,2.8958333,Cat People (1982)
+675,54,3.5555556,"Nosferatu (Nosferatu, eine Symphonie des Grauens) (1922)"
+676,77,3.3376622,"Crucible, The (1996)"
+677,1,3.0,Fire on the Mountain (1996)
+678,219,2.8082192,Volcano (1997)
+679,107,3.046729,Conan the Barbarian (1981)
+680,34,2.5588236,Kull the Conqueror (1997)
+681,27,2.4444444,Wishmaster (1997)
+682,100,3.06,I Know What You Did Last Summer (1997)
+683,49,2.4081633,Rocket Man (1997)
+684,169,3.7928994,In the Line of Fire (1993)
+685,157,3.3566878,Executive Decision (1996)
+686,50,3.68,"Perfect World, A (1993)"
+687,69,2.1884058,McHale's Navy (1997)
+688,44,1.8409091,Leave It to Beaver (1997)
+689,87,3.1494253,"Jackal, The (1997)"
+690,155,3.4580646,Seven Years in Tibet (1997)
+691,16,3.5,Dark City (1998)
+692,164,3.628049,"American President, The (1995)"
+693,91,3.6483517,Casino (1995)
+694,44,4.0454545,Persuasion (1995)
+695,13,2.9230769,Kicking and Screaming (1995)
+696,79,3.1392405,City Hall (1996)
+697,40,3.425,"Basketball Diaries, The (1995)"
+698,10,3.0,"Browning Version, The (1994)"
+699,102,3.6764705,Little Women (1994)
+700,15,2.6,Miami Rhapsody (1995)
+701,10,4.0,"Wonderful, Horrible Life of Leni Riefenstahl, The (1993)"
+702,53,3.018868,Barcelona (1994)
+703,19,3.5789473,Widows' Peak (1994)
+704,24,3.0416667,"House of the Spirits, The (1993)"
+705,137,3.9927008,Singin' in the Rain (1952)
+706,6,2.6666667,Bad Moon (1996)
+707,70,3.9285715,Enchanted April (1991)
+708,101,3.4752476,"Sex, Lies, and Videotape (1989)"
+709,104,4.0288463,Strictly Ballroom (1992)
+710,79,3.5696204,Better Off Dead... (1985)
+711,1,4.0,"Substance of Fire, The (1996)"
+712,51,3.0784314,Tin Men (1987)
+713,72,3.6111112,Othello (1995)
+714,13,3.2307692,Carrington (1995)
+715,87,3.275862,To Die For (1995)
+716,58,3.1551723,Home for the Holidays (1995)
+717,82,2.817073,"Juror, The (1996)"
+718,16,3.6875,In the Bleak Midwinter (1995)
+719,29,2.413793,Canadian Bacon (1994)
+720,86,3.0232558,First Knight (1995)
+721,54,3.4444444,Mallrats (1995)
+722,58,2.9310346,Nine Months (1995)
+723,34,3.1470587,Boys on the Side (1995)
+724,76,3.4868422,Circle of Friends (1995)
+725,16,2.75,Exit to Eden (1994)
+726,14,2.4285715,Fluke (1995)
+727,63,3.4603174,Immortal Beloved (1994)
+728,45,3.0222223,Junior (1994)
+729,81,3.4814816,Nell (1994)
+730,24,3.5,"Queen Margot (Reine Margot, La) (1994)"
+731,39,3.1538463,"Corrina, Corrina (1994)"
+732,180,3.65,Dave (1993)
+733,15,3.2,Go Fish (1994)
+734,27,2.5185184,Made in America (1993)
+735,137,3.8540146,Philadelphia (1993)
+736,78,3.9358974,Shadowlands (1993)
+737,59,2.9830508,Sirens (1994)
+738,31,2.8387096,Threesome (1994)
+739,164,3.3231707,Pretty Woman (1990)
+740,63,3.4761906,Jane Eyre (1996)
+741,58,3.4482758,"Last Supper, The (1995)"
+742,267,3.6441948,Ransom (1996)
+743,39,1.948718,"Crow: City of Angels, The (1996)"
+744,92,3.4565217,Michael Collins (1996)
+745,16,3.875,"Ruling Class, The (1972)"
+746,119,3.6638656,Real Genius (1985)
+747,102,3.4607842,Benny & Joon (1993)
+748,316,3.1234176,"Saint, The (1997)"
+749,51,3.1764705,"MatchMaker, The (1997)"
+750,124,3.8548386,Amistad (1997)
+751,180,3.4277778,Tomorrow Never Dies (1997)
+752,39,3.3076923,"Replacement Killers, The (1998)"
+753,24,3.7083333,Burnt By the Sun (1994)
+754,57,3.3859649,Red Corner (1997)
+755,96,3.3125,Jumanji (1995)
+756,128,2.8984375,Father of the Bride Part II (1995)
+757,4,2.75,Across the Sea of Time (1995)
+758,21,1.7142857,Lawnmower Man 2: Beyond Cyberspace (1996)
+759,11,2.1818182,Fair Game (1995)
+760,46,2.652174,Screamers (1995)
+761,44,3.0454545,Nick of Time (1995)
+762,115,3.3913043,Beautiful Girls (1996)
+763,149,3.3892617,Happy Gilmore (1996)
+764,29,2.7586207,If Lucy Fell (1996)
+765,32,2.8125,Boomerang (1992)
+766,9,3.1111112,Man of the Year (1995)
+767,11,2.1818182,"Addiction, The (1995)"
+768,52,3.0769231,Casper (1995)
+769,42,2.452381,Congo (1995)
+770,57,3.3859649,Devil in a Blue Dress (1995)
+771,41,2.6341465,Johnny Mnemonic (1995)
+772,49,3.0612245,Kids (1995)
+773,17,2.9411764,Mute Witness (1994)
+774,32,2.9375,"Prophecy, The (1995)"
+775,26,2.7692308,Something to Talk About (1995)
+776,9,3.2222223,Three Wishes (1995)
+777,4,1.25,Castle Freak (1995)
+778,76,3.5526316,Don Juan DeMarco (1995)
+779,31,2.548387,Drop Zone (1994)
+780,69,3.0,Dumb & Dumber (1994)
+781,84,3.3333333,French Kiss (1995)
+782,10,2.6,Little Odessa (1994)
+783,37,2.7297297,Milk Money (1994)
+784,2,1.0,Beyond Bedlam (1993)
+785,39,3.1538463,Only You (1994)
+786,14,2.642857,"Perez Family, The (1995)"
+787,13,3.2307692,Roommates (1995)
+788,3,1.6666666,Relative Fear (1994)
+789,47,3.5744681,Swimming with Sharks (1995)
+790,66,2.909091,Tommy Boy (1995)
+791,10,2.5,"Baby-Sitters Club, The (1995)"
+792,86,3.7209303,Bullets Over Broadway (1994)
+793,10,3.5,Crooklyn (1994)
+794,46,3.652174,It Could Happen to You (1994)
+795,21,2.4285715,Richie Rich (1994)
+796,36,3.0833333,Speechless (1994)
+797,31,3.096774,Timecop (1994)
+798,9,2.2222223,Bad Company (1995)
+799,5,3.2,Boys Life (1995)
+800,26,2.8846154,In the Mouth of Madness (1995)
+801,16,2.8125,"Air Up There, The (1994)"
+802,40,2.7,Hard Target (1993)
+803,9,2.5555556,Heaven & Earth (1993)
+804,8,2.875,Jimmy Hollywood (1994)
+805,27,3.6296296,Manhattan Murder Mystery (1993)
+806,50,3.46,Menace II Society (1993)
+807,9,2.7777777,Poetic Justice (1993)
+808,31,2.8387096,"Program, The (1993)"
+809,43,2.9069767,Rising Sun (1993)
+810,45,2.8888888,"Shadow, The (1994)"
+811,18,3.9444444,Thirty-Two Short Films About Glenn Gould (1993)
+812,18,3.1111112,Andre (1994)
+813,56,3.892857,"Celluloid Closet, The (1995)"
+814,1,5.0,"Great Day in Harlem, A (1994)"
+815,112,3.232143,One Fine Day (1996)
+816,21,2.4285715,Candyman: Farewell to the Flesh (1995)
+817,3,2.6666667,Frisk (1995)
+818,25,2.76,Girl 6 (1996)
+819,40,2.7,Eddie (1996)
+820,93,2.7741935,Space Jam (1996)
+821,22,3.0454545,Mrs. Winterbourne (1996)
+822,4,3.0,Faces (1968)
+823,82,2.878049,Mulholland Falls (1996)
+824,49,2.7551022,"Great White Hype, The (1996)"
+825,83,3.0361445,"Arrival, The (1996)"
+826,80,2.575,"Phantom, The (1996)"
+827,57,2.7719297,Daylight (1996)
+828,13,2.6923077,Alaska (1996)
+829,34,2.6470587,Fled (1996)
+830,1,1.0,Power 98 (1995)
+831,91,2.4615386,Escape from L.A. (1996)
+832,22,2.5454545,Bogus (1996)
+833,49,3.2040815,Bulletproof (1996)
+834,25,2.2,Halloween: The Curse of Michael Myers (1995)
+835,15,3.8666666,"Gay Divorcee, The (1934)"
+836,26,3.7692308,Ninotchka (1939)
+837,25,3.92,Meet John Doe (1941)
+838,4,2.75,In the Line of Duty 2 (1987)
+839,4,2.5,Loch Ness (1995)
+840,53,2.6603773,Last Man Standing (1996)
+841,48,2.75,"Glimmer Man, The (1996)"
+842,27,3.148148,Pollyanna (1960)
+843,30,3.0,"Shaggy Dog, The (1959)"
+844,42,3.357143,Freeway (1996)
+845,176,3.465909,That Thing You Do! (1996)
+846,44,3.0681818,To Gillian on Her 37th Birthday (1996)
+847,55,3.7272727,Looking for Richard (1996)
+848,9,3.5555556,"Murder, My Sweet (1944)"
+849,53,2.7169812,Days of Thunder (1990)
+850,4,4.0,"Perfect Candidate, A (1996)"
+851,4,3.75,Two or Three Things I Know About Her (1966)
+852,1,1.0,"Bloody Child, The (1996)"
+853,14,3.857143,Braindead (1992)
+854,16,3.375,Bad Taste (1987)
+855,66,3.7272727,Diva (1981)
+856,36,3.8333333,Night on Earth (1991)
+857,1,3.0,Paris Was a Woman (1995)
+858,3,1.0,Amityville: Dollhouse (1996)
+859,15,2.6666667,April Fool's Day (1986)
+860,16,2.25,"Believers, The (1987)"
+861,3,2.3333333,Nosferatu a Venezia (1986)
+862,18,2.1111112,Jingle All the Way (1996)
+863,24,3.9166667,"Garden of Finzi-Contini, The (Giardino dei Finzi-Contini, Il) (1970)"
+864,86,3.1627908,My Fellow Americans (1996)
+865,21,3.4761906,"Ice Storm, The (1997)"
+866,119,3.3193278,Michael (1996)
+867,6,4.0,"Whole Wide World, The (1996)"
+868,5,3.8,Hearts and Minds (1996)
+869,24,3.0,Fools Rush In (1997)
+870,9,2.7777777,Touch (1997)
+871,75,2.4,Vegas Vacation (1997)
+872,42,3.0952382,Love Jones (1997)
+873,81,2.9629629,Picture Perfect (1997)
+874,39,3.2564104,Career Girls (1997)
+875,53,2.7358491,She's So Lovely (1997)
+876,47,2.7021277,Money Talks (1997)
+877,52,2.5384614,Excess Baggage (1997)
+878,33,2.5151515,That Darn Cat! (1997)
+879,136,3.2720587,"Peacemaker, The (1997)"
+880,59,3.1694915,Soul Food (1997)
+881,45,2.9333334,Money Talks (1997)
+882,34,3.2941177,Washington Square (1997)
+883,13,3.2307692,Telling Lies in America (1997)
+884,7,3.2857144,Year of the Horse (1997)
+885,13,2.2307692,Phantoms (1998)
+886,53,3.0754716,"Life Less Ordinary, A (1997)"
+887,64,3.609375,Eve's Bayou (1997)
+888,15,3.4666667,One Night Stand (1997)
+889,13,3.3846154,"Tango Lesson, The (1997)"
+890,43,1.9534883,Mortal Kombat: Annihilation (1997)
+891,6,2.6666667,Bent (1997)
+892,53,2.7547169,Flubber (1997)
+893,14,2.4285715,For Richer or Poorer (1997)
+894,19,1.8947369,Home Alone 3 (1997)
+895,106,3.2169812,Scream 2 (1997)
+896,44,3.7727273,"Sweet Hereafter, The (1997)"
+897,2,1.5,Time Tracers (1995)
+898,58,3.224138,"Postman, The (1997)"
+899,9,3.4444444,"Winter Guest, The (1997)"
+900,42,3.6904762,Kundun (1997)
+901,12,1.9166666,Mr. Magoo (1997)
+902,42,3.8333333,"Big Lebowski, The (1998)"
+903,18,3.1111112,Afterglow (1997)
+904,20,3.45,Ma vie en rose (My Life in Pink) (1997)
+905,27,3.2222223,Great Expectations (1998)
+906,21,3.1904762,Oscar & Lucinda (1997)
+907,2,2.0,Vermin (1998)
+908,20,2.5,Half Baked (1998)
+909,13,3.7692308,Dangerous Beauty (1998)
+910,4,2.0,Nil By Mouth (1997)
+911,4,2.5,Twilight (1998)
+912,9,3.0,U.S. Marshalls (1998)
+913,2,2.5,Love and Death on Long Island (1997)
+914,11,2.7272727,Wild Things (1998)
+915,13,3.9230769,Primary Colors (1998)
+916,18,3.1666667,Lost in Space (1998)
+917,7,3.4285715,Mercury Rising (1998)
+918,8,3.0,City of Angels (1998)
+919,96,3.7916667,"City of Lost Children, The (1995)"
+920,5,2.2,Two Bits (1995)
+921,46,3.9782608,Farewell My Concubine (1993)
+922,34,3.8235295,Dead Man (1995)
+923,58,4.1551723,Raise the Red Lantern (1991)
+924,85,3.4,White Squall (1996)
+925,34,3.3235295,Unforgettable (1996)
+926,101,2.7029703,Down Periscope (1996)
+927,6,3.1666667,"Flower of My Secret, The (Flor de mi secreto, La) (1995)"
+928,104,3.1153846,"Craft, The (1996)"
+929,40,2.7,Harriet the Spy (1996)
+930,80,2.7,Chain Reaction (1996)
+931,57,2.1578948,"Island of Dr. Moreau, The (1996)"
+932,40,2.925,First Kid (1996)
+933,21,2.4285715,"Funeral, The (1996)"
+934,68,2.9264705,"Preacher's Wife, The (1996)"
+935,7,3.2857144,Paradise Road (1997)
+936,32,3.9375,Brassed Off (1996)
+937,37,3.4054055,"Thousand Acres, A (1997)"
+938,25,2.88,"Smile Like Yours, A (1997)"
+939,60,3.6,Murder in the First (1995)
+940,32,2.34375,Airheads (1994)
+941,46,3.0652175,With Honors (1994)
+942,45,3.488889,What's Love Got to Do with It (1993)
+943,40,3.475,Killing Zoe (1994)
+944,43,3.0,Renaissance Man (1994)
+945,40,3.925,Charade (1963)
+946,61,3.147541,"Fox and the Hound, The (1981)"
+947,17,3.235294,"Big Blue, The (Grand bleu, Le) (1988)"
+948,48,2.1666667,Booty Call (1997)
+949,71,3.3380282,How to Make an American Quilt (1995)
+950,30,2.9,Georgia (1995)
+951,39,2.8205128,"Indian in the Cupboard, The (1995)"
+952,45,3.1777778,Blue in the Face (1995)
+953,22,3.3181818,Unstrung Heroes (1995)
+954,11,3.5454545,Unzipped (1995)
+955,49,3.4081633,Before Sunrise (1995)
+956,46,3.6086957,Nobody's Fool (1994)
+957,2,2.0,Pushing Hands (1992)
+958,14,3.7857144,To Live (Huozhe) (1994)
+959,64,3.46875,Dazed and Confused (1993)
+960,25,3.24,Naked (1993)
+961,34,3.6176472,Orlando (1993)
+962,23,3.1304348,Ruby in Paradise (1993)
+963,41,4.292683,Some Folks Call It a Sling Blade (1993)
+964,9,3.3333333,"Month by the Lake, A (1995)"
+965,21,3.6666667,Funny Face (1957)
+966,26,4.1923075,"Affair to Remember, An (1957)"
+967,12,3.1666667,Little Lord Fauntleroy (1936)
+968,18,3.7222223,"Inspector General, The (1949)"
+969,75,3.8,Winnie the Pooh and the Blustery Day (1968)
+970,8,3.25,Hear My Song (1991)
+971,34,3.6764705,Mediterraneo (1991)
+972,28,3.1785715,Passion Fish (1992)
+973,4,3.5,Grateful Dead (1995)
+974,32,3.03125,Eye for an Eye (1996)
+975,44,3.159091,Fear (1996)
+976,12,1.8333334,Solo (1996)
+977,49,2.6938775,"Substitute, The (1996)"
+978,27,2.5185184,Heaven's Prisoners (1996)
+979,35,3.2,"Trigger Effect, The (1996)"
+980,22,3.1818182,Mother Night (1996)
+981,8,1.75,Dangerous Ground (1997)
+982,20,2.8,Maximum Risk (1996)
+983,15,2.4,"Rich Man's Wife, The (1996)"
+984,44,2.8636363,Shadow Conspiracy (1997)
+985,22,2.8636363,Blood & Wine (1997)
+986,23,2.5652175,Turbulence (1997)
+987,4,2.5,Underworld (1997)
+988,86,2.3139534,"Beautician and the Beast, The (1997)"
+989,32,2.84375,Cats Don't Dance (1997)
+990,33,3.090909,Anna Karenina (1997)
+991,25,2.24,Keys to Tulsa (1997)
+992,4,3.0,Head Above Water (1996)
+993,66,3.5151515,Hercules (1997)
+994,7,2.2857144,"Last Time I Committed Suicide, The (1997)"
+995,31,3.1612904,"Kiss Me, Guido (1997)"
+996,14,2.5,"Big Green, The (1995)"
+997,16,2.125,Stuart Saves His Family (1995)
+998,16,2.5625,Cabin Boy (1994)
+999,10,2.8,Clean Slate (1994)
+1000,10,3.0,Lightning Jack (1994)
+1001,17,2.0,"Stupids, The (1996)"
+1002,8,1.875,"Pest, The (1997)"
+1003,8,2.25,That Darn Cat! (1997)
+1004,9,3.1111112,Geronimo: An American Legend (1993)
+1005,22,3.6818182,"Double vie de Véronique, La (Double Life of Veronique, The) (1991)"
+1006,23,2.826087,Until the End of the World (Bis ans Ende der Welt) (1991)
+1007,47,4.12766,Waiting for Guffman (1996)
+1008,37,3.3783784,I Shot Andy Warhol (1996)
+1009,64,3.375,Stealing Beauty (1996)
+1010,44,3.25,Basquiat (1996)
+1011,93,3.2258065,2 Days in the Valley (1996)
+1012,100,3.53,Private Parts (1997)
+1013,38,2.2894738,Anaconda (1997)
+1014,98,3.0612245,Romy and Michele's High School Reunion (1997)
+1015,12,2.8333333,Shiloh (1997)
+1016,137,3.4598541,Con Air (1997)
+1017,50,3.24,Trees Lounge (1996)
+1018,32,3.1875,Tie Me Up! Tie Me Down! (1990)
+1019,31,3.967742,"Die xue shuang xiong (Killer, The) (1989)"
+1020,35,3.8857143,Gaslight (1944)
+1021,38,3.8157895,8 1/2 (1963)
+1022,32,3.4375,"Fast, Cheap & Out of Control (1997)"
+1023,31,2.580645,Fathers' Day (1997)
+1024,15,3.6,Mrs. Dalloway (1997)
+1025,44,2.9318182,Fire Down Below (1997)
+1026,4,2.5,"Lay of the Land, The (1997)"
+1027,3,2.6666667,"Shooter, The (1995)"
+1028,148,3.0405405,Grumpier Old Men (1995)
+1029,14,2.0,Jury Duty (1995)
+1030,20,2.25,"Beverly Hillbillies, The (1993)"
+1031,7,2.2857144,Lassie (1994)
+1032,16,2.875,Little Big League (1994)
+1033,32,2.78125,Homeward Bound II: Lost in San Francisco (1996)
+1034,27,2.5185184,"Quest, The (1996)"
+1035,68,3.1617646,Cool Runnings (1993)
+1036,24,2.75,Drop Dead Fred (1991)
+1037,24,2.0,Grease 2 (1982)
+1038,17,2.8235295,Switchback (1997)
+1039,90,4.0111113,Hamlet (1996)
+1040,25,2.6,Two if by Sea (1996)
+1041,62,3.1935484,Forget Paris (1995)
+1042,28,3.142857,Just Cause (1995)
+1043,8,3.0,Rent-a-Kid (1995)
+1044,40,3.225,"Paper, The (1994)"
+1045,25,3.24,Fearless (1993)
+1046,46,3.173913,Malice (1993)
+1047,134,2.835821,Multiplicity (1996)
+1048,73,3.0136986,She's the One (1996)
+1049,25,2.52,House Arrest (1996)
+1050,43,3.6511629,"Ghost and Mrs. Muir, The (1947)"
+1051,41,3.2439024,"Associate, The (1996)"
+1052,25,2.28,Dracula: Dead and Loving It (1995)
+1053,24,3.4583333,Now and Then (1995)
+1054,23,2.3043478,Mr. Wrong (1996)
+1055,10,3.2,"Simple Twist of Fate, A (1994)"
+1056,10,3.2,Cronos (1992)
+1057,22,2.3181818,"Pallbearer, The (1996)"
+1058,15,3.2666667,"War, The (1994)"
+1059,35,2.7714286,Don't Be a Menace to South Central While Drinking Your Juice in the Hood (1996)
+1060,39,3.0512822,"Adventures of Pinocchio, The (1996)"
+1061,29,2.9310346,"Evening Star, The (1996)"
+1062,12,3.75,Four Days in September (1997)
+1063,41,3.6585367,"Little Princess, A (1995)"
+1064,4,4.25,Crossfire (1947)
+1065,53,3.490566,Koyaanisqatsi (1983)
+1066,16,3.0,Balto (1995)
+1067,44,3.4545455,Bottle Rocket (1996)
+1068,12,3.1666667,"Star Maker, The (Uomo delle stelle, L') (1995)"
+1069,18,3.1666667,Amateur (1994)
+1070,27,3.7407408,Living in Oblivion (1995)
+1071,16,2.875,Party Girl (1995)
+1072,7,2.4285715,"Pyromaniac's Love Story, A (1995)"
+1073,66,3.8181818,Shallow Grave (1994)
+1074,77,2.961039,Reality Bites (1994)
+1075,7,3.4285715,"Man of No Importance, A (1994)"
+1076,12,2.25,"Pagemaster, The (1994)"
+1077,8,3.125,Love and a .45 (1994)
+1078,22,2.7727273,Oliver & Company (1988)
+1079,45,2.2444444,Joe's Apartment (1996)
+1080,2,4.0,Celestial Clockwork (1994)
+1081,8,2.75,Curdled (1996)
+1082,8,2.625,Female Perversions (1996)
+1083,6,2.5,Albino Alligator (1996)
+1084,21,3.857143,Anne Frank Remembered (1995)
+1085,11,3.0,Carried Away (1996)
+1086,21,3.2857144,It's My Party (1995)
+1087,10,1.7,Bloodsport 2 (1995)
+1088,13,2.2307692,Double Team (1997)
+1089,38,2.131579,Speed 2: Cruise Control (1997)
+1090,37,2.4054055,Sliver (1993)
+1091,43,2.7209303,Pete's Dragon (1977)
+1092,12,2.5,Dear God (1996)
+1093,23,3.0869565,Live Nude Girls (1995)
+1094,12,2.4166667,"Thin Line Between Love and Hate, A (1996)"
+1095,29,2.6206896,High School High (1996)
+1096,3,2.6666667,Commandments (1997)
+1097,18,3.5,"Hate (Haine, La) (1995)"
+1098,42,3.6904762,Flirting With Disaster (1996)
+1099,13,3.4615386,"Red Firecracker, Green Firecracker (1994)"
+1100,8,2.625,What Happened Was... (1994)
+1101,74,3.7702703,Six Degrees of Separation (1993)
+1102,7,2.4285715,Two Much (1996)
+1103,19,3.7894738,Trust (1990)
+1104,4,3.0,C'est arrivé près de chez vous (1992)
+1105,18,2.8333333,Firestorm (1998)
+1106,4,3.0,"Newton Boys, The (1998)"
+1107,18,3.0555556,Beyond Rangoon (1995)
+1108,5,2.4,Feast of July (1995)
+1109,28,3.4285715,Death and the Maiden (1994)
+1110,41,2.8536584,Tank Girl (1995)
+1111,7,3.4285715,Double Happiness (1994)
+1112,15,2.8,Cobb (1994)
+1113,22,3.2727273,Mrs. Parker and the Vicious Circle (1994)
+1114,10,3.3,Faithful (1996)
+1115,29,3.413793,Twelfth Night (1996)
+1116,13,3.6153846,"Mark of Zorro, The (1940)"
+1117,19,3.1052632,Surviving Picasso (1996)
+1118,47,3.255319,Up in Smoke (1978)
+1119,59,3.661017,Some Kind of Wonderful (1987)
+1120,17,3.0,I'm Not Rappaport (1996)
+1121,21,3.7619047,"Umbrellas of Cherbourg, The (Parapluies de Cherbourg, Les) (1964)"
+1122,1,5.0,They Made Me a Criminal (1939)
+1123,3,3.6666667,"Last Time I Saw Paris, The (1954)"
+1124,12,3.8333333,"Farewell to Arms, A (1932)"
+1125,4,4.25,"Innocents, The (1961)"
+1126,32,3.34375,"Old Man and the Sea, The (1958)"
+1127,11,2.909091,"Truman Show, The (1998)"
+1128,13,2.6923077,Heidi Fleiss: Hollywood Madam (1995) 
+1129,28,3.5714285,Chungking Express (1994)
+1130,1,4.0,Jupiter's Wife (1994)
+1131,13,4.0,Safe (1995)
+1132,32,2.625,Feeling Minnesota (1996)
+1133,30,2.9666667,Escape to Witch Mountain (1975)
+1134,38,3.3157895,Get on the Bus (1996)
+1135,46,2.9782608,"Doors, The (1991)"
+1136,29,3.4827585,Ghosts of Mississippi (1996)
+1137,29,3.9655173,Beautiful Thing (1996)
+1138,5,3.4,Best Men (1997)
+1139,33,2.6060605,Hackers (1995)
+1140,17,2.2941177,"Road to Wellville, The (1994)"
+1141,9,3.3333333,"War Room, The (1993)"
+1142,44,4.0454545,When We Were Kings (1996)
+1143,15,4.0,Hard Eight (1996)
+1144,3,3.6666667,"Quiet Room, The (1996)"
+1145,9,2.6666667,Blue Chips (1994)
+1146,3,2.0,Calendar Girl (1993)
+1147,21,3.6666667,My Family (1995)
+1148,9,3.3333333,Tom & Viv (1994)
+1149,26,3.8461537,Walkabout (1971)
+1150,9,3.1111112,Last Dance (1996)
+1151,7,2.142857,Original Gangstas (1996)
+1152,28,3.4285715,In Love and War (1996)
+1153,19,3.4736843,Backbeat (1993)
+1154,12,3.3333333,Alphaville (1965)
+1155,3,3.3333333,"Rendezvous in Paris (Rendez-vous de Paris, Les) (1995)"
+1156,1,3.0,Cyclo (1995)
+1157,25,2.88,"Relic, The (1997)"
+1158,4,4.0,"Fille seule, La (A Single Girl) (1995)"
+1159,11,3.5454545,Stalker (1979)
+1160,26,3.6153846,Love! Valour! Compassion! (1997)
+1161,13,2.9230769,Palookaville (1996)
+1162,5,1.6,Phat Beach (1996)
+1163,25,2.68,"Portrait of a Lady, The (1996)"
+1164,6,2.1666667,Zeus and Roxanne (1997)
+1165,14,1.8571428,Big Bully (1996)
+1166,12,3.1666667,Love & Human Remains (1993)
+1167,11,3.5454545,"Sum of Us, The (1994)"
+1168,22,3.3181818,Little Buddha (1993)
+1169,10,4.1,Fresh (1994)
+1170,27,3.074074,Spanking the Monkey (1994)
+1171,14,3.142857,Wild Reeds (1994)
+1172,15,3.6666667,"Women, The (1939)"
+1173,7,2.5714285,Bliss (1997)
+1174,8,3.25,Caught (1996)
+1175,5,3.4,Hugo Pool (1997)
+1176,22,3.3636363,Welcome To Sarajevo (1997)
+1177,7,1.8571428,Dunston Checks In (1996)
+1178,19,2.4736843,Major Payne (1994)
+1179,9,2.1111112,Man of the House (1995)
+1180,10,2.5,I Love Trouble (1994)
+1181,10,2.5,"Low Down Dirty Shame, A (1994)"
+1182,13,2.3076923,Cops and Robbersons (1994)
+1183,19,2.2105262,"Cowboy Way, The (1994)"
+1184,10,2.5,"Endless Summer 2, The (1994)"
+1185,18,2.2777777,In the Army Now (1994)
+1186,3,3.3333333,"Inkwell, The (1994)"
+1187,13,3.2307692,Switchblade Sisters (1975)
+1188,44,2.7727273,Young Guns II (1990)
+1189,3,5.0,Prefontaine (1997)
+1190,11,3.3636363,That Old Feeling (1997)
+1191,3,4.3333335,"Letter From Death Row, A (1998)"
+1192,13,3.3846154,"Boys of St. Vincent, The (1993)"
+1193,10,3.8,Before the Rain (Pred dozhdot) (1994)
+1194,31,4.064516,Once Were Warriors (1994)
+1195,11,3.2727273,Strawberry and Chocolate (Fresa y chocolate) (1993)
+1196,3,3.0,"Savage Nights (Nuits fauves, Les) (1992)"
+1197,45,3.5555556,"Family Thing, A (1996)"
+1198,7,3.142857,Purple Noon (1960)
+1199,23,2.8695652,Cemetery Man (Dellamorte Dellamore) (1994)
+1200,7,3.2857144,Kim (1950)
+1201,1,5.0,Marlene Dietrich: Shadow and Light (1996) 
+1202,8,3.5,"Maybe, Maybe Not (Bewegte Mann, Der) (1994)"
+1203,21,4.047619,Top Hat (1935)
+1204,18,3.6111112,To Be or Not to Be (1942)
+1205,6,3.0,"Secret Agent, The (1996)"
+1206,19,2.6842105,Amos & Andrew (1993)
+1207,17,2.2941177,Jade (1995)
+1208,20,2.85,Kiss of Death (1995)
+1209,15,2.5333333,Mixed Nuts (1994)
+1210,38,2.7368422,Virtuosity (1995)
+1211,12,3.4166667,Blue Sky (1994)
+1212,6,2.8333333,Flesh and Bone (1993)
+1213,6,2.1666667,Guilty as Sin (1993)
+1214,9,2.0,In the Realm of the Senses (Ai no corrida) (1976)
+1215,30,1.9333333,Barb Wire (1996)
+1216,6,3.0,Kissed (1996)
+1217,39,2.871795,Assassins (1995)
+1218,26,3.4615386,Friday (1995)
+1219,20,2.9,"Goofy Movie, A (1995)"
+1220,30,3.3333333,Higher Learning (1995)
+1221,39,3.4871795,When a Man Loves a Woman (1994)
+1222,25,2.68,Judgment Night (1993)
+1223,4,3.5,King of the Hill (1993)
+1224,12,2.6666667,"Scout, The (1994)"
+1225,14,2.642857,Angus (1995)
+1226,32,3.375,Night Falls on Manhattan (1997)
+1227,8,2.375,"Awfully Big Adventure, An (1995)"
+1228,48,2.4583333,Under Siege 2: Dark Territory (1995)
+1229,13,2.1538463,Poison Ivy II (1995)
+1230,18,1.8333334,Ready to Wear (Pret-A-Porter) (1994)
+1231,22,2.5,Marked for Death (1990)
+1232,17,2.4705882,Madonna: Truth or Dare (1991)
+1233,6,3.5,Nénette et Boni (1996)
+1234,8,2.375,Chairman of the Board (1998)
+1235,1,4.0,"Big Bang Theory, The (1994)"
+1236,1,3.0,"Other Voices, Other Rooms (1997)"
+1237,6,3.5,Twisted (1996)
+1238,8,3.125,Full Speed (1996)
+1239,18,2.4444444,Cutthroat Island (1995)
+1240,26,3.6538463,Ghost in the Shell (Kokaku kidotai) (1995)
+1241,6,2.6666667,"Van, The (1996)"
+1242,5,2.6,"Old Lady Who Walked in the Sea, The (Vieille qui marchait dans la mer, La) (1991)"
+1243,7,3.7142856,Night Flier (1997)
+1244,36,2.9166667,Metro (1997)
+1245,19,3.2105262,Gridlock'd (1997)
+1246,7,1.5714285,Bushwhacked (1995)
+1247,6,1.8333334,Bad Girls (1994)
+1248,19,3.0,Blink (1994)
+1249,12,2.8333333,For Love or Money (1993)
+1250,6,1.5,Best of the Best 3: No Turning Back (1995)
+1251,8,4.125,A Chef in Love (1996)
+1252,9,3.0,"Contempt (Mépris, Le) (1963)"
+1253,7,2.4285715,"Tie That Binds, The (1995)"
+1254,11,1.8181819,Gone Fishin' (1997)
+1255,8,2.25,Broken English (1996)
+1256,3,2.0,"Designated Mourner, The (1997)"
+1257,4,1.75,"Designated Mourner, The (1997)"
+1258,23,2.5217392,Trial and Error (1997)
+1259,4,2.0,Pie in the Sky (1995)
+1260,4,2.75,Total Eclipse (1995)
+1261,4,3.25,"Run of the Country, The (1995)"
+1262,8,3.625,Walking and Talking (1996)
+1263,15,2.9333334,Foxfire (1996)
+1264,7,3.2857144,Nothing to Lose (1994)
+1265,19,3.0526316,Star Maps (1997)
+1266,12,3.1666667,Bread and Chocolate (Pane e cioccolata) (1973)
+1267,33,3.0,Clockers (1995)
+1268,10,3.3,Bitter Moon (1992)
+1269,10,3.9,Love in the Afternoon (1957)
+1270,7,2.2857144,Life with Mikey (1993)
+1271,7,2.7142856,North (1994)
+1272,5,1.8,Talking About Sex (1994)
+1273,15,2.7333333,Color of Night (1994)
+1274,11,1.7272727,Robocop 3 (1993)
+1275,4,2.5,Killer (Bulletproof Heart) (1994)
+1276,8,2.5,Sunset Park (1996)
+1277,19,3.4210527,Set It Off (1996)
+1278,16,3.625,Selena (1997)
+1279,9,2.8888888,Wild America (1997)
+1280,16,2.6875,Gang Related (1997)
+1281,13,3.1538463,Manny & Lo (1996)
+1282,9,3.2222223,"Grass Harp, The (1995)"
+1283,19,2.6842105,Out to Sea (1997)
+1284,26,2.8461537,Before and After (1996)
+1285,15,3.1333334,Princess Caraboo (1994)
+1286,17,3.7058823,Shall We Dance? (1937)
+1287,6,1.3333334,Ed (1996)
+1288,7,3.0,Denise Calls Up (1995)
+1289,7,2.142857,Jack and Sarah (1995)
+1290,2,1.5,Country Life (1994)
+1291,15,2.2,Celtic Pride (1996)
+1292,3,1.6666666,"Simple Wish, A (1997)"
+1293,3,5.0,Star Kid (1997)
+1294,7,3.142857,Ayn Rand: A Sense of Life (1997)
+1295,7,2.5714285,Kicked in the Head (1997)
+1296,20,3.25,Indian Summer (1996)
+1297,12,2.8333333,Love Affair (1994)
+1298,9,3.6666667,"Band Wagon, The (1953)"
+1299,8,3.0,Penny Serenade (1941)
+1300,9,2.3333333,'Til There Was You (1997)
+1301,5,3.8,Stripes (1981)
+1302,5,3.4,Late Bloomers (1996)
+1303,18,2.3333333,"Getaway, The (1994)"
+1304,2,2.5,New York Cop (1996)
+1305,7,2.4285715,National Lampoon's Senior Trip (1995)
+1306,2,3.0,Delta of Venus (1994)
+1307,2,1.5,Carmen Miranda: Bananas Is My Business (1994)
+1308,2,1.0,Babyfever (1994)
+1309,1,1.0,"Very Natural Thing, A (1974)"
+1310,1,3.0,"Walk in the Sun, A (1945)"
+1311,16,2.5,Waiting to Exhale (1995)
+1312,7,3.0,"Pompatus of Love, The (1996)"
+1313,14,3.142857,Palmetto (1998)
+1314,11,2.4545455,Surviving the Game (1994)
+1315,23,3.1304348,Inventing the Abbotts (1997)
+1316,7,2.7142856,"Horse Whisperer, The (1998)"
+1317,4,2.0,"Journey of August King, The (1995)"
+1318,3,1.3333334,Catwalk (1995)
+1319,4,1.75,"Neon Bible, The (1995)"
+1320,1,1.0,Homage (1995)
+1321,2,2.5,Open Season (1996)
+1322,6,2.3333333,Metisse (Café au Lait) (1993)
+1323,3,2.6666667,"Wooden Man's Bride, The (Wu Kui) (1994)"
+1324,5,2.4,Loaded (1994)
+1325,1,1.0,August (1996)
+1326,6,3.3333333,Boys (1996)
+1327,3,2.3333333,Captives (1994)
+1328,6,3.1666667,Of Love and Shadows (1994)
+1329,1,1.0,"Low Life, The (1994)"
+1330,4,2.5,An Unforgettable Summer (1994)
+1331,4,3.0,"Last Klezmer: Leopold Kozlowski, His Life and Music, The (1995)"
+1332,2,2.0,My Life and Times With Antonin Artaud (En compagnie d'Antonin Artaud) (1993)
+1333,5,2.8,Midnight Dancers (Sibak) (1994)
+1334,2,1.0,Somebody to Love (1994)
+1335,11,2.6363637,American Buffalo (1996)
+1336,10,1.8,Kazaam (1996)
+1337,9,2.3333333,Larger Than Life (1996)
+1338,4,2.25,Two Deaths (1995)
+1339,1,1.0,Stefano Quantestorie (1993)
+1340,1,1.0,"Crude Oasis, The (1995)"
+1341,1,1.0,Hedd Wyn (1992)
+1342,2,2.5,"Convent, The (Convento, O) (1995)"
+1343,1,1.0,Lotto Land (1995)
+1344,5,3.2,"Story of Xinghua, The (1993)"
+1345,2,2.0,"Day the Sun Turned Cold, The (Tianguo niezi) (1994)"
+1346,5,2.4,Dingo (1992)
+1347,4,2.75,"Ballad of Narayama, The (Narayama Bushiko) (1958)"
+1348,1,1.0,Every Other Weekend (1990)
+1349,1,1.0,Mille bolle blu (1993)
+1350,2,1.5,Crows and Sparrows (1949)
+1351,3,2.0,Lover's Knot (1996)
+1352,1,1.0,Shadow of Angels (Schatten der Engel) (1976)
+1353,5,2.6,1-900 (1994)
+1354,2,1.0,Venice/Venice (1992)
+1355,6,2.6666667,Infinity (1996)
+1356,3,2.6666667,Ed's Next Move (1996)
+1357,3,2.6666667,For the Moment (1994)
+1358,2,3.0,The Deadly Cure (1996)
+1359,2,1.0,Boys in Venice (1996)
+1360,2,1.5,"Sexual Life of the Belgians, The (1994)"
+1361,3,2.6666667,"Search for One-eye Jimmy, The (1996)"
+1362,2,2.0,American Strays (1996)
+1363,1,1.0,"Leopard Son, The (1996)"
+1364,1,1.0,Bird of Prey (1996)
+1365,2,1.5,Johnny 100 Pesos (1993)
+1366,1,1.0,JLG/JLG - autoportrait de décembre (1994)
+1367,5,4.2,Faust (1994)
+1368,6,3.6666667,Mina Tannenbaum (1994)
+1369,4,2.75,"Forbidden Christ, The (Cristo proibito, Il) (1950)"
+1370,3,2.6666667,I Can't Sleep (J'ai pas sommeil) (1994)
+1371,2,1.5,"Machine, The (1994)"
+1372,3,3.0,"Stranger, The (1994)"
+1373,1,1.0,Good Morning (1971)
+1374,2,1.0,Falling in Love Again (1980)
+1375,10,3.6,"Cement Garden, The (1993)"
+1376,7,2.142857,Meet Wally Sparks (1997)
+1377,4,3.25,Hotel de Love (1996)
+1378,5,2.2,Rhyme & Reason (1997)
+1379,7,2.857143,Love and Other Catastrophes (1996)
+1380,6,2.3333333,Hollow Reed (1996)
+1381,8,3.25,Losing Chase (1996)
+1382,4,2.0,"Bonheur, Le (1965)"
+1383,6,2.0,"Second Jungle Book: Mowgli & Baloo, The (1997)"
+1384,3,1.6666666,Squeeze (1996)
+1385,5,2.8,Roseanna's Grave (For Roseanna) (1997)
+1386,6,2.6666667,Tetsuo II: Body Hammer (1992)
+1387,3,2.0,Fall (1997)
+1388,6,3.3333333,Gabbeh (1996)
+1389,3,3.0,Mondo (1996)
+1390,2,2.0,"Innocent Sleep, The (1995)"
+1391,3,2.0,For Ever Mozart (1996)
+1392,5,2.0,"Locusts, The (1997)"
+1393,9,2.1111112,Stag (1997)
+1394,7,2.4285715,Swept from the Sea (1997)
+1395,6,2.3333333,Hurricane Streets (1998)
+1396,5,4.2,Stonewall (1995)
+1397,5,3.2,Of Human Bondage (1934)
+1398,2,4.5,Anna (1996)
+1399,7,2.4285715,Stranger in the House (1997)
+1400,10,3.1,Picture Bride (1995)
+1401,18,3.2222223,M. Butterfly (1993)
+1402,4,2.75,"Ciao, Professore! (1993)"
+1403,4,2.75,Caro Diario (Dear Diary) (1994)
+1404,13,3.2307692,Withnail and I (1987)
+1405,6,3.3333333,Boy's Life 2 (1997)
+1406,5,3.4,When Night Is Falling (1995)
+1407,20,2.25,"Specialist, The (1994)"
+1408,3,1.0,Gordy (1995)
+1409,7,2.857143,"Swan Princess, The (1994)"
+1410,4,2.75,Harlem (1993)
+1411,28,2.5714285,Barbarella (1968)
+1412,6,1.6666666,Land Before Time III: The Time of the Great Giving (1995) (V)
+1413,8,2.75,Street Fighter (1994)
+1414,1,2.0,Coldblooded (1995)
+1415,9,2.4444444,"Next Karate Kid, The (1994)"
+1416,5,2.4,No Escape (1994)
+1417,2,2.5,"Turning, The (1992)"
+1418,3,3.6666667,"Joy Luck Club, The (1993)"
+1419,16,2.125,Highlander III: The Sorcerer (1994)
+1420,3,1.3333334,Gilligan's Island: The Movie (1998)
+1421,11,3.1818182,My Crazy Life (Mi vida loca) (1993)
+1422,4,2.25,Suture (1993)
+1423,4,2.25,"Walking Dead, The (1995)"
+1424,3,2.3333333,I Like It Like That (1994)
+1425,10,2.6,I'll Do Anything (1994)
+1426,8,3.25,Grace of My Heart (1996)
+1427,5,2.8,Drunks (1995)
+1428,12,3.6666667,SubUrbia (1997)
+1429,4,2.75,Sliding Doors (1998)
+1430,3,2.3333333,Ill Gotten Gains (1997)
+1431,5,3.4,Legal Deceit (1997)
+1432,3,1.0,"Mighty, The (1998)"
+1433,2,2.0,Men of Means (1998)
+1434,10,2.5,Shooting Fish (1997)
+1435,7,2.5714285,"Steal Big, Steal Little (1995)"
+1436,2,2.5,Mr. Jones (1993)
+1437,9,2.0,House Party 3 (1994)
+1438,5,2.4,Panther (1995)
+1439,8,3.0,Jason's Lyric (1994)
+1440,5,3.0,Above the Rim (1994)
+1441,7,2.5714285,Moonlight and Valentino (1995)
+1442,5,2.4,"Scarlet Letter, The (1995)"
+1443,4,3.75,8 Seconds (1994)
+1444,19,2.4736843,That Darn Cat! (1965)
+1445,4,2.75,Ladybird Ladybird (1994)
+1446,15,3.1333334,"Bye Bye, Love (1995)"
+1447,1,3.0,Century (1993)
+1448,3,3.6666667,My Favorite Season (1993)
+1449,8,4.625,Pather Panchali (1955)
+1450,2,4.0,Golden Earrings (1947)
+1451,15,3.8666666,Foreign Correspondent (1940)
+1452,1,4.0,Lady of Burlesque (1943)
+1453,1,2.0,Angel on My Shoulder (1946)
+1454,6,3.0,Angel and the Badman (1947)
+1455,2,2.5,"Outlaw, The (1943)"
+1456,7,3.7142856,Beat the Devil (1954)
+1457,1,3.0,Love Is All There Is (1996)
+1458,1,4.0,"Damsel in Distress, A (1937)"
+1459,7,3.5714285,Madame Butterfly (1995)
+1460,1,3.0,Sleepover (1995)
+1461,1,2.0,Here Comes Cookie (1935)
+1462,7,3.7142856,"Thieves (Voleurs, Les) (1996)"
+1463,3,3.3333333,"Boys, Les (1997)"
+1464,3,2.3333333,"Stars Fell on Henrietta, The (1995)"
+1465,3,2.3333333,Last Summer in the Hamptons (1995)
+1466,6,4.0,Margaret's Museum (1995)
+1467,2,5.0,"Saint of Fort Washington, The (1993)"
+1468,6,3.3333333,"Cure, The (1995)"
+1469,12,3.1666667,Tom and Huck (1995)
+1470,5,2.6,Gumby: The Movie (1995)
+1471,9,2.4444444,Hideaway (1995)
+1472,2,3.5,"Visitors, The (Visiteurs, Les) (1993)"
+1473,9,3.5555556,"Little Princess, The (1939)"
+1474,6,2.8333333,Nina Takes a Lover (1994)
+1475,8,2.875,Bhaji on the Beach (1993)
+1476,1,2.0,Raw Deal (1948)
+1477,2,2.5,Nightwatch (1997)
+1478,18,2.7222223,Dead Presidents (1995)
+1479,8,2.75,Reckless (1995)
+1480,11,2.2727273,Herbie Rides Again (1974)
+1481,2,3.0,S.F.W. (1994)
+1482,1,4.0,"Gate of Heavenly Peace, The (1995)"
+1483,12,3.4166667,"Man in the Iron Mask, The (1998)"
+1484,3,2.6666667,"Jerky Boys, The (1994)"
+1485,4,3.5,"Colonel Chabert, Le (1994)"
+1486,1,1.0,Girl in the Cadillac (1995)
+1487,5,2.0,Even Cowgirls Get the Blues (1993)
+1488,4,3.0,Germinal (1993)
+1489,5,2.2,Chasers (1994)
+1490,3,3.0,Fausto (1993)
+1491,2,3.0,Tough and Deadly (1995)
+1492,1,4.0,Window to Paris (1994)
+1493,1,1.0,"Modern Affair, A (1995)"
+1494,1,1.0,"Mostro, Il (1994)"
+1495,5,3.6,Flirt (1995)
+1496,5,2.8,Carpool (1996)
+1497,2,3.0,"Line King: Al Hirschfeld, The (1996)"
+1498,1,4.0,Farmer & Chase (1995)
+1499,4,3.25,Grosse Fatigue (1994)
+1500,2,5.0,Santa with Muscles (1996)
+1501,5,3.0,Prisoner of the Mountains (Kavkazsky Plennik) (1996)
+1502,2,1.5,Naked in New York (1994)
+1503,10,3.1,Gold Diggers: The Secret of Bear Mountain (1995)
+1504,3,3.6666667,"Bewegte Mann, Der (1994)"
+1505,1,4.0,Killer: A Journal of Murder (1995)
+1506,3,3.6666667,Nelly & Monsieur Arnaud (1995)
+1507,1,3.0,Three Lives and Only One Death (1996)
+1508,3,2.3333333,"Babysitter, The (1995)"
+1509,5,1.6,Getting Even with Dad (1994)
+1510,1,3.0,Mad Dog Time (1996)
+1511,5,3.2,Children of the Revolution (1996)
+1512,6,4.0,"World of Apu, The (Apur Sansar) (1959)"
+1513,3,2.0,Sprung (1997)
+1514,7,3.142857,Dream With the Fishes (1997)
+1515,1,4.0,Wings of Courage (1995)
+1516,3,4.0,"Wedding Gift, The (1994)"
+1517,5,2.8,Race the Sun (1996)
+1518,12,3.0,Losing Isaiah (1995)
+1519,2,3.0,New Jersey Drive (1995)
+1520,1,3.0,"Fear, The (1995)"
+1521,4,3.0,Mr. Wonderful (1993)
+1522,7,2.4285715,Trial by Jury (1994)
+1523,2,3.0,"Good Man in Africa, A (1994)"
+1524,8,4.25,Kaspar Hauser (1993)
+1525,1,4.0,"Object of My Affection, The (1998)"
+1526,1,4.0,Witness (1985)
+1527,7,2.4285715,Senseless (1998)
+1528,3,2.3333333,Nowhere (1997)
+1529,5,2.8,Underground (1995)
+1530,5,2.0,Jefferson in Paris (1995)
+1531,7,3.2857144,Far From Home: The Adventures of Yellow Dog (1995)
+1532,2,2.0,Foreign Student (1994)
+1533,1,4.0,I Don't Want to Talk About It (De eso no se habla) (1993)
+1534,6,2.1666667,Twin Town (1997)
+1535,4,3.0,"Enfer, L' (1994)"
+1536,1,5.0,Aiqing wansui (1994)
+1537,4,4.0,Cosi (1996)
+1538,3,3.0,All Over Me (1997)
+1539,4,1.75,Being Human (1993)
+1540,10,2.8,"Amazing Panda Adventure, The (1995)"
+1541,2,3.5,"Beans of Egypt, Maine, The (1994)"
+1542,2,3.0,"Scarlet Letter, The (1926)"
+1543,1,3.0,Johns (1996)
+1544,3,2.6666667,It Takes Two (1995)
+1545,4,2.5,Frankie Starlight (1995)
+1546,1,1.0,Shadows (Cienie) (1988)
+1547,2,3.0,"Show, The (1995)"
+1548,1,1.0,The Courtyard (1995)
+1549,2,1.5,Dream Man (1995)
+1550,2,3.0,Destiny Turns on the Radio (1995)
+1551,2,2.0,"Glass Shield, The (1994)"
+1552,3,2.0,"Hunted, The (1995)"
+1553,4,2.75,"Underneath, The (1995)"
+1554,2,3.0,Safe Passage (1994)
+1555,5,2.6,"Secret Adventures of Tom Thumb, The (1993)"
+1556,2,2.0,Condition Red (1995)
+1557,1,1.0,Yankee Zulu (1994)
+1558,7,3.5714285,Aparajito (1956)
+1559,1,1.0,Hostile Intentions (1994)
+1560,4,2.75,Clean Slate (Coup de Torchon) (1981)
+1561,1,1.0,Tigrero: A Film That Was Never Made (1994)
+1562,1,1.0,"Eye of Vichy, The (Oeil de Vichy, L') (1993)"
+1563,1,1.0,"Promise, The (Versprechen, Das) (1994)"
+1564,1,1.0,To Cross the Rubicon (1991)
+1565,1,1.0,Daens (1992)
+1566,1,1.0,"Man from Down Under, The (1943)"
+1567,1,1.0,Careful (1992)
+1568,1,1.0,Vermont Is For Lovers (1992)
+1569,1,1.0,"Vie est belle, La (Life is Rosey) (1987)"
+1570,1,1.0,Quartier Mozart (1992)
+1571,1,1.0,Touki Bouki (Journey of the Hyena) (1973)
+1572,1,1.0,Wend Kuuni (God's Gift) (1982)
+1573,2,2.5,Spirits of the Dead (Tre passi nel delirio) (1968)
+1574,1,1.0,Pharaoh's Army (1995)
+1575,1,1.0,"I, Worst of All (Yo, la peor de todas) (1990)"
+1576,1,1.0,"Hungarian Fairy Tale, A (1987)"
+1577,1,1.0,"Death in the Garden (Mort en ce jardin, La) (1956)"
+1578,2,2.0,"Collectionneuse, La (1967)"
+1579,1,1.0,Baton Rouge (1988)
+1580,1,1.0,Liebelei (1933)
+1581,1,1.0,"Woman in Question, The (1950)"
+1582,1,1.0,T-Men (1947)
+1583,1,1.0,"Invitation, The (Zaproszenie) (1986)"
+1584,1,1.0,"Symphonie pastorale, La (1946)"
+1585,2,2.5,American Dream (1990)
+1586,1,1.0,Lashou shentan (1992)
+1587,1,1.0,Terror in a Texas Town (1958)
+1588,2,2.0,Salut cousin! (1996)
+1589,4,3.0,Schizopolis (1996)
+1590,2,2.0,"To Have, or Not (1995)"
+1591,6,3.1666667,Duoluo tianshi (1995)
+1592,5,3.6,"Magic Hour, The (1998)"
+1593,1,4.0,Death in Brunswick (1991)
+1594,2,4.5,Everest (1998)
+1595,1,2.0,Shopping (1994)
+1596,1,2.0,Nemesis 2: Nebula (1995)
+1597,5,3.0,Romper Stomper (1992)
+1598,6,2.5,City of Industry (1997)
+1599,1,5.0,Someone Else's America (1995)
+1600,4,3.75,Guantanamera (1994)
+1601,1,1.0,Office Killer (1997)
+1602,3,3.3333333,"Price Above Rubies, A (1998)"
+1603,1,3.0,Angela (1995)
+1604,1,4.0,He Walked by Night (1948)
+1605,4,3.0,Love Serenade (1996)
+1606,1,2.0,Deceiver (1997)
+1607,3,3.3333333,Hurricane Streets (1998)
+1608,4,2.25,Buddy (1997)
+1609,3,1.6666666,B*A*P*S (1997)
+1610,3,2.0,"Truth or Consequences, N.M. (1997)"
+1611,2,3.0,Intimate Relations (1996)
+1612,4,3.75,"Leading Man, The (1996)"
+1613,1,4.0,Tokyo Fist (1995)
+1614,1,3.0,"Reluctant Debutante, The (1958)"
+1615,10,3.0,Warriors of Virtue (1997)
+1616,1,4.0,Desert Winds (1995)
+1617,2,3.0,Hugo Pool (1997)
+1618,1,1.0,King of New York (1990)
+1619,1,3.0,All Things Fair (1996)
+1620,9,3.2222223,"Sixth Man, The (1997)"
+1621,1,1.0,Butterfly Kiss (1995)
+1622,3,2.3333333,"Paris, France (1993)"
+1623,3,4.0,"Cérémonie, La (1995)"
+1624,1,2.0,Hush (1998)
+1625,1,4.0,Nightwatch (1997)
+1626,1,1.0,Nobody Loves Me (Keiner liebt mich) (1994)
+1627,1,3.0,"Wife, The (1995)"
+1628,4,3.75,Lamerica (1994)
+1629,2,4.0,Nico Icon (1995)
+1630,1,3.0,"Silence of the Palace, The (Saimt el Qusur) (1994)"
+1631,2,3.5,"Slingshot, The (1993)"
+1632,1,3.0,Land and Freedom (Tierra y libertad) (1995)
+1633,1,3.0,Á köldum klaka (Cold Fever) (1994)
+1634,1,2.0,Etz Hadomim Tafus (Under the Domin Tree) (1994)
+1635,1,3.0,Two Friends (1986) 
+1636,1,4.0,Brothers in Trouble (1995)
+1637,1,3.0,Girls Town (1996)
+1638,1,3.0,Normal Life (1996)
+1639,3,4.3333335,Bitter Sugar (Azucar Amargo) (1996)
+1640,1,3.0,"Eighth Day, The (1996)"
+1641,1,3.0,Dadetown (1995)
+1642,2,4.5,Some Mother's Son (1996)
+1643,4,3.75,Angel Baby (1995)
+1644,2,1.5,Sudden Manhattan (1996)
+1645,1,4.0,"Butcher Boy, The (1998)"
+1646,2,3.5,Men With Guns (1997)
+1647,1,3.0,Hana-bi (1997)
+1648,1,2.0,"Niagara, Niagara (1997)"
+1649,1,3.0,"Big One, The (1997)"
+1650,1,4.0,"Butcher Boy, The (1998)"
+1651,1,4.0,"Spanish Prisoner, The (1997)"
+1652,3,1.6666666,Temptress Moon (Feng Yue) (1996)
+1653,1,5.0,Entertaining Angels: The Dorothy Day Story (1996)
+1654,1,1.0,Chairman of the Board (1998)
+1655,1,2.0,"Favor, The (1994)"
+1656,2,3.5,Little City (1998)
+1657,1,3.0,Target (1995)
+1658,3,3.0,"Substance of Fire, The (1996)"
+1659,1,1.0,Getting Away With Murder (1996)
+1660,1,2.0,Small Faces (1995)
+1661,1,1.0,"New Age, The (1994)"
+1662,2,2.5,Rough Magic (1995)
+1663,1,2.0,Nothing Personal (1995)
+1664,4,3.25,8 Heads in a Duffel Bag (1997)
+1665,1,2.0,"Brother's Kiss, A (1997)"
+1666,1,2.0,Ripe (1996)
+1667,1,3.0,"Next Step, The (1995)"
+1668,1,3.0,Wedding Bell Blues (1996)
+1669,1,2.0,MURDER and murder (1996)
+1670,1,3.0,Tainted (1998)
+1671,1,1.0,"Further Gesture, A (1996)"
+1672,2,2.0,Kika (1993)
+1673,1,3.0,Mirage (1995)
+1674,1,4.0,Mamma Roma (1962)
+1675,1,3.0,"Sunchaser, The (1996)"
+1676,1,2.0,"War at Home, The (1996)"
+1677,1,3.0,Sweet Nothing (1995)
+1678,1,1.0,Mat' i syn (1997)
+1679,1,3.0,B. Monkey (1998)
+1680,1,2.0,Sliding Doors (1998)
+1681,1,3.0,You So Crazy (1994)
+1682,1,3.0,Scream of Stone (Schrei aus Stein) (1991)
